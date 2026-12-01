@@ -11,9 +11,9 @@ OXIDNS_SHA256=3eeb696340bb3d113ea4a9c392503b078f3eff0fd7c70f92a6f3e0e31af3a16b
 
 # --- pcdn-detector：C 版（0.38MB、无 GC），与 TOML 里“C 版本没有 GC”的说明对应 ---
 PCDN_REPO=Womsxd/pcdn-detector-c
-PCDN_VERSION=v0.0.1-beta.2
+PCDN_VERSION=v0.0.1
 PCDN_ASSET=pcdn-detect-arm64
-PCDN_SHA256=843872f13def6da0362be3c66b02de3c536341d1315ba767b2f504f740eff88d
+PCDN_SHA256=
 
 # --- mihomo geo 数据（MetaCubeX 用滚动 tag 发布）---
 GEODATA_BASE=https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest

@@ -16,5 +16,5 @@ PKG_2_DEST=package/new/OpenWrt-nikki
 
 PKG_3_NAME=luci-app-pcdn-detector
 PKG_3_REPO=https://github.com/Womsxd/luci-app-pcdn-detector
-PKG_3_COMMIT=066bc0ca57546c3e9e32e37bf28efe8dc476024f
+PKG_3_COMMIT=79ad7be15fc2ce5dc04c5d8b16c4df552637e61a
 PKG_3_DEST=package/new/luci-app-pcdn-detector
