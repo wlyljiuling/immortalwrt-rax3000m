@@ -13,7 +13,7 @@ OXIDNS_SHA256=3eeb696340bb3d113ea4a9c392503b078f3eff0fd7c70f92a6f3e0e31af3a16b
 PCDN_REPO=Womsxd/pcdn-detector-c
 PCDN_VERSION=v0.0.1
 PCDN_ASSET=pcdn-detect-arm64
-PCDN_SHA256=
+PCDN_SHA256=dd522b3447c845bfcdaa888eec8080fc0fbf66449f683786b9c82ff87f852a92
 
 # --- mihomo geo 数据（MetaCubeX 用滚动 tag 发布）---
 GEODATA_BASE=https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest
